@@ -6,6 +6,9 @@ import time
 import math
 import argparse
 from isaaclab.app import AppLauncher
+import sys
+
+print(sys.argv)
 
 # add argparse arguments
 parser = argparse.ArgumentParser(description="Tutorial on running the cartpole RL environment.")
@@ -18,6 +21,10 @@ args_cli = parser.parse_args()
 # launch omniverse app
 app_launcher = AppLauncher(args_cli)
 simulation_app = app_launcher.app
+
+print(sys.argv)
+sys.argv = [sys.argv[0]]
+print(sys.argv)
 
 """Rest everything follows."""
 
